@@ -2,6 +2,10 @@
 
 # Laravel Go GitHub Readme
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-github-readme?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-github-readme/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-github-readme/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-github-readme/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-github-readme?style=flat-square)](LICENSE.md)
+
 Fetch a GitHub repository README and render it to HTML in [Laravel for Go](https://go.laravel.com):
 
 - conditional requests (ETag) after a check window, and a negative cache for missing READMEs;
