@@ -3,7 +3,7 @@ module github.com/jeffersongoncalves/laravel-go-github-readme
 go 1.27.4
 
 require (
-	github.com/yuin/goldmark v1.8.7
+	github.com/yuin/goldmark v1.8.8
 	go.laravel.com v0.7.0
 )
 
